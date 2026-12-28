@@ -2,7 +2,7 @@
 # File              : .zshrc
 # Author            : Alexander Santos <asantos@lightningleap.us>
 # Date              : 19.10.2022
-# Last Modified Date: 23.09.2026
+# Last Modified Date: 15.12.2026
 # Last Modified By  : Alexander Santos <asantos@lightningleap.us>
 # If you come from bash you might have to change your $PATH.
 # export PATH=$HOME/bin:/usr/local/bin:$PATH
@@ -148,7 +148,6 @@ export PATH=$PATH:$HOME/.dotnet:$HOME/.dotnet/tools
 export DOCKER_BUILDKIT=1
 export claude=""
 
-alias claude="/home/alex/.claude/local/claude"
 alias sail='sh $([ -f sail ] && echo sail || echo vendor/bin/sail)'
 export PATH="$HOME/.config/composer/vendor/bin:$PATH"
 export ANDROID_HOME="$HOME/Android/Sdk"
@@ -157,3 +156,5 @@ export PATH="$PATH:$ANDROID_HOME/emulator"
 export PATH="$PATH:$ANDROID_HOME/cmdline-tools/latest/bin"
 export ANDROID_HOME="$HOME/Android/Sdk"
 export PATH="$PATH:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin"
+autoload -U compinit; compinit
+export PATH="$(npm prefix -g)/bin:$PATH"
